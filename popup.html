@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tab to Todo</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🗂️ Tab to Todo</h1>
+
+      <div class="toolbar">
+        <button id="saveTabs">💾 Save Tabs</button>
+        <button id="restoreTabs">🔄 Restore</button>
+        <button id="toggleTheme">🌓 Theme</button>
+      </div>
+
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search tabs..." />
+        <select id="sortSelect">
+          <option value="time">Sort by Time</option>
+          <option value="title">Sort by Title</option>
+          <option value="domain">Sort by Domain</option>
+        </select>
+      </div>
+
+      <ul id="todoList"></ul>
+
+      <div class="footer">
+        <button id="exportJSON">📤 Export</button>
+        <button id="importJSON">📥 Import</button>
+        <button id="clearAll">🗑️ Clear</button>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
